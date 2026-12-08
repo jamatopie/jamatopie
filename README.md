@@ -48,3 +48,10 @@
 
 ***
 </details>
+
+<details>
+   <summary>﹖</summary>
+
+ɪ᪻ͥᷱ᷍ The art belongs to yarapaikamaio on X/twt.
+
+</details>
