@@ -7,8 +7,9 @@
 ![k](https://i.imgur.com/Jzftik4.gif)
 
 ***
-
+<p align="center">ততততততততততততততততততততততততততততততত
 <p align="center">🪞</p>
+<p align="center">ততততততততততততততততততততততততততততততত
 <details>
 <summary><p align="right">         𝓙𝓐𝓜𝓐𝓣𝓞  .   𝓟 ;</p></summary>
    
@@ -18,9 +19,8 @@
 </details>
 
 ![jammy and spoke](https://i.imgur.com/celUBIY.jpeg)
-   ༄        [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/)         ᭪༊   [s⍴᥆𝗍і𝖿ᥡ](https://open.spotify.com/user/31qps5uxka6awz6aevu72l5b6esu?si=fdjIkCtHTvufdMCKb-iK_g&utm_source=copy-link)        ᭪༊   [𝖿m](https://www.last.fm/user/starsfxrw0rth) 
+   ༄  [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/)[s⍴᥆𝗍і𝖿ᥡ](https://open.spotify.com/user/31qps5uxka6awz6aevu72l5b6esu?si=fdjIkCtHTvufdMCKb-iK_g&utm_source=copy-link)[𝖿m](https://www.last.fm/user/starsfxrw0rth) 
 
-<p align="center"> /•᷅‎‎•᷄\੭ </p>
 
 ***
 
@@ -30,12 +30,20 @@
 𝒂𝒃𝒐𝒖𝒕 𝒎𝒆
 
 *** 
-<p align="right"> hi im a fucking chud and i live love like c*h and ints pretty pls & i love making new cuddle buds</p>
-
-<p align="right"> im zyren, any prns i prefer he/them and im avaib anytime unless stated
+<p align="center">ততততততততততততততততততততততততততততততত
    
-<p align="right"> note: im way 2 lazy to make all of this jamato p ish now im way past my prime
+<p align="right"> ʰⁱ ⁱᵐ ᵃ ᶠᵘᶜᵏⁱⁿᵍ ᶜʰᵘᵈ ᵃⁿᵈ ⁱ ˡⁱᵛᵉ ˡᵒᵛᵉ ˡⁱᵏᵉ ᶜ*ʰ ᵃⁿᵈ ⁱⁿᵗˢ ᵖʳᵉᵗᵗʸ ᵖˡˢ & ⁱ ˡᵒᵛᵉ ᵐᵃᵏⁱⁿᵍ ⁿᵉʷ ᶜᵘᵈᵈˡᵉ ᵇᵘᵈˢ</p>
 
+<p align="right"> ⁱᵐ ᶻʸʳᵉⁿ, ᵃⁿʸ ᵖʳⁿˢ ⁱ ᵖʳᵉᶠᵉʳ ʰᵉ/ᵗʰᵉᵐ ᵃⁿᵈ ⁱᵐ ᵃᵛᵃⁱᵇ ᵃⁿʸᵗⁱᵐᵉ ᵘⁿˡᵉˢˢ ˢᵗᵃᵗᵉᵈ
+
+
+<p align="center">ততততততততততততততততততততততততততততততত
+
+   
+<p align="right"> ⁿᵒᵗᵉ; ⁱᵐ ʷᵃʸ ² ˡᵃᶻʸ ᵗᵒ ᵐᵃᵏᵉ ᵃˡˡ ᵒᶠ ᵗʰⁱˢ ʲᵃᵐᵃᵗᵒ ᵖ ⁱˢʰ ⁿᵒʷ ⁱᵐ ʷᵃʸ ᵖᵃˢᵗ ᵐʸ ᵖʳⁱᵐᵉ
+
+<p align="right"> ᴾ.ˢ; ᵗʰᵉ ᶜᵒˡᵒʳ ᶜᵒᵈᵉˢ ˢʳᵉⁿᵗ ʷᵒʳᵏⁱⁿᵍ ᶠᵒʳ ᵐᵉ ᵒʳ ⁱᵐ ʲᵘˢᵗ ᵃⁿᵈ ⁱᵐᵖᵃᵗⁱᵉⁿᵗ ᶠᵘᶜᵏ ᵃⁿᵈ ʷᵒⁿᵗ ˡᵉᵗ ⁱᵗ ˡᵒᵃᵈ
+   
 ***
 </details>
 
@@ -52,6 +60,10 @@
 <details>
    <summary>﹖</summary>
 
-ɪ᪻ͥᷱ᷍ The art belongs to yarapaikamaio on X/twt.
+***
+
+ɪ᪻ͥᷱ᷍ 𝐓𝐡𝐞 𝐚𝐫𝐭 𝐛𝐞𝐥𝐨𝐧𝐠𝐬 𝐭𝐨 𝐲𝐚𝐫𝐚𝐩𝐚𝐢𝐤𝐚𝐦𝐚𝐢𝐨 𝐨𝐧 𝐗/𝐭𝐰𝐭.
+
+***
 
 </details>
