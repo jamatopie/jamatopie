@@ -29,11 +29,22 @@
    
 𝒂𝒃𝒐𝒖𝒕 𝒎𝒆
 
+*** 
 <p align="right"> hi im a fucking chud and i live love like c*h and ints pretty pls & i love making new cuddle buds</p>
 
 <p align="right"> im zyren, any prns i prefer he/them and im avaib anytime unless stated
    
 <p align="right"> note: im way 2 lazy to make all of this jamato p ish now im way past my prime
 
+***
 </details>
 
+<details>
+   <summary>﹖</summary>
+   
+***
+   
+   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qps5uxka6awz6aevu72l5b6esu&cover_image=true&theme=natemoo-re&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=991818&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
+***
+</details>
