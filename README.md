@@ -1,3 +1,4 @@
+![borderup](https://i.imgur.com/fbJxais.png)
 
 <p align="center">༄  𝖈*𝖍 𝖊𝖓𝖈 ؛ 𝖈𝖚𝖉𝖈𝖔𝖒𝖋 </p>
 <p align="center">ᴵ ᵐⁱᵍʰᵗ ⁿᵒᵗ ᵗᵃˡᵏ ᵐᵘᶜʰ </p>
@@ -18,11 +19,13 @@
 
 </details>
 
-![jammy and spoke](https://i.imgur.com/celUBIY.jpeg)
+![jammy and spoke](https://i.imgur.com/VT7vH9z.png)
    ༄  [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/)[s⍴᥆𝗍і𝖿ᥡ](https://open.spotify.com/user/31qps5uxka6awz6aevu72l5b6esu?si=fdjIkCtHTvufdMCKb-iK_g&utm_source=copy-link)[𝖿m](https://www.last.fm/user/starsfxrw0rth) 
 
 
 ***
+
+
 
 <details>
   <summary>﹖</summary>
@@ -67,3 +70,4 @@
 ***
 
 </details>
+
