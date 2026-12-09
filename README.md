@@ -19,7 +19,7 @@
 
 </details>
 
-![jammy and spoke](https://i.imgur.com/VT7vH9z.png)
+![jammy and spoke](https://i.imgur.com/GCAvMBw.png)
    ༄  [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/) |၊ ੭﹕﹒[s⍴᥆𝗍і𝖿ᥡ](https://open.spotify.com/user/31qps5uxka6awz6aevu72l5b6esu?si=fdjIkCtHTvufdMCKb-iK_g&utm_source=copy-link) |၊ ੭﹕﹒[𝖿m](https://www.last.fm/user/starsfxrw0rth) ᭪༊
 
 
