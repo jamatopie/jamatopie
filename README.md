@@ -20,7 +20,7 @@
 </details>
 
 ![jammy and spoke](https://i.imgur.com/VT7vH9z.png)
-   ༄  [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/)[s⍴᥆𝗍і𝖿ᥡ](https://open.spotify.com/user/31qps5uxka6awz6aevu72l5b6esu?si=fdjIkCtHTvufdMCKb-iK_g&utm_source=copy-link)[𝖿m](https://www.last.fm/user/starsfxrw0rth) 
+   ༄  [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/) |၊ ੭﹕﹒[s⍴᥆𝗍і𝖿ᥡ](https://open.spotify.com/user/31qps5uxka6awz6aevu72l5b6esu?si=fdjIkCtHTvufdMCKb-iK_g&utm_source=copy-link) |၊ ੭﹕﹒[𝖿m](https://www.last.fm/user/starsfxrw0rth) ᭪༊
 
 
 ***
@@ -28,7 +28,7 @@
 <p align="center">ততততততততততততততততততততততততততততততত
 
 <details>
-  <summary>﹖</summary>
+  <summary>﹖ 𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟♞𓎡𓎢𝄞𓎟𓎠 亗</summary>
    
 𝒂𝒃𝒐𝒖𝒕 𝒎𝒆
 
@@ -51,7 +51,7 @@
 </details>
 
 <details>
-   <summary>﹖</summary>
+   <summary>﹖ 𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𝄞𓎟𓎠 亗</summary>
    
 ***
    
@@ -61,7 +61,7 @@
 </details>
 
 <details>
-   <summary>﹖</summary>
+   <summary>? 𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠 亗</summary>
 
 ***
 
@@ -70,4 +70,10 @@
 ***
 
 </details>
+
+✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 
+✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 
+
+![border](https://i.imgur.com/vMCV5yW.png)
+<p align="center">⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔ 𝓐𝓬𝓽. 𝓡𝓮𝓪𝓬𝓽. 𝓣𝓱𝓲𝓷𝓴. ⏔⏔⏔⏔
 
