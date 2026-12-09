@@ -28,7 +28,7 @@
 <p align="center">ততততততততততততততততততততততততততততততত
 
 <details>
-  <summary>﹖ 𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠 亗</summary>
+  <summary>﹖ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ☣︎ ⠀ ⠀ ⠀ ♞ ⠀ ⠀  亗</summary>
    
 𝒂𝒃𝒐𝒖𝒕 𝒎𝒆
 
@@ -51,7 +51,7 @@
 </details>
 
 <details>
-   <summary>﹖ 𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠 亗</summary>
+   <summary>﹖ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ♞ ⠀ ⠀  亗</summary>
    
 ***
    
@@ -61,7 +61,7 @@
 </details>
 
 <details>
-   <summary>? 𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠 亗</summary>
+   <summary>? ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀  亗</summary>
 
 ***
 
